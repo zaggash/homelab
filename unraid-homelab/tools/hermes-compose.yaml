@@ -1,7 +1,7 @@
 services:
   hermes-w: &hermes_service
     container_name: hermes-w
-    image: ghcr.io/zaggash/hermes-agent:v2026.9.24@sha256:9fd2ac88b1dd7854e0fd34cb649a93c1dd21ce156029cb69ab95b1581399c235
+    image: nousresearch/hermes-agent:v0.23.5@sha256:bc79a80fc9cb97521f4380c5d5b2ad88e2469e50fc1d5027339bbb42cc206854
     command: gateway run
     labels:
       folder.view3: Tools
@@ -21,3 +21,11 @@ services:
     container_name: hermes-p
     volumes:
       - "${SECRET_APPDATA}/hermes/p-agent:/opt/data/"
+    environment:
+      TZ: ${TZ}
+      HERMES_UID: ${UID}
+      HERMES_GID: ${GID}
+      HERMES_DASHBOARD_BASIC_AUTH_USERNAME: ${SECRET_EMAIL}
+      HERMES_DASHBOARD_BASIC_AUTH_PASSWORD: ${HERMES_DASHBOARD_PASSWORD}
+    ports:
+      - 192.168.1.50:9120:9120
