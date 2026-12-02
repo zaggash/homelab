@@ -1,4 +1,4 @@
-FROM eclipse-temurin:11.0.33.1_1-jre@sha256:a298638ba3974f939a06d284ead417880777f2875a2fe510d0c71727b6bc847c
+FROM eclipse-temurin:11.0.33.1_1-jre@sha256:23de37711ed33b9bcad750477b1b31b069b2354150e8598f352c93191c699c4c
 # renovate: datasource=github-tags depName=Pugmatt/BedrockConnect versioning=loose
 ENV BEDROCK_CONNECT=1.72.1
 RUN mkdir -p /app
