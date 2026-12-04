@@ -53,7 +53,7 @@ volumes:
 
 steps:
   - name: sync-icons
-    image: alpine:3.24
+    image: alpine:3.25
     volumes:
       - name: appdata
         path: /appdata
@@ -116,7 +116,7 @@ volumes:
 
 steps:
   - name: compose-config-check
-    image: alpine:3.24
+    image: alpine:3.25
     volumes:
       - name: dockersock
         path: /var/run/docker.sock
@@ -134,7 +134,7 @@ steps:
           - unraid-homelab/**
 
   - name: move-authelia-config
-    image: alpine:3.24
+    image: alpine:3.25
     volumes:
       - name: appdata
         path: /appdata
@@ -154,7 +154,7 @@ steps:
       - compose-config-check
 
   - name: move-traefik-config
-    image: alpine:3.24
+    image: alpine:3.25
     volumes:
       - name: appdata
         path: /appdata
@@ -174,7 +174,7 @@ steps:
       - compose-config-check
 
   - name: deploy
-    image: alpine:3.24
+    image: alpine:3.25
     volumes:
       - name: dockersock
         path: /var/run/docker.sock
