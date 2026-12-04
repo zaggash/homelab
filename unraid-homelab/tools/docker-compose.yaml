@@ -4,7 +4,6 @@ include:
   - sftpgo-compose.yaml
   - homebox-compose.yaml
   - db-backup-compose.yaml
-  - hermes-compose.yaml
 
 networks:
   tools:
