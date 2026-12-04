@@ -1,7 +1,7 @@
 services:
   hassio-somfyprotect2mqtt:
     container_name: hassio-somfyprotect2mqtt
-    image: docker.io/minims/somfyprotect2mqtt:v2026.11.6@sha256:0f89cd0d8bdb4f4ea541a9e2f725c8915845b596b8afb94cd2d4f058efd7fe44
+    image: docker.io/minims/somfyprotect2mqtt:2026.11.8@sha256:1386b4de6e8a76f07dcad5bc883a7c59166acef8d01826241663e3d78ac99a87
     labels:
       folder.view3: Hassio
       net.unraid.docker.icon: file://${SECRET_APPDATA}/icons/somfyprotect.png
