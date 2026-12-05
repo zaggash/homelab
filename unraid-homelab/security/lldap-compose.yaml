@@ -1,7 +1,7 @@
 services:
   lldap:
     container_name: lldap
-    image: ghcr.io/lldap/lldap:latest-alpine@sha256:67646e6297576cee212a7ddce1b9d8674e7bd7e76d1c79e4282d7793a407d63a
+    image: ghcr.io/lldap/lldap:latest-alpine@sha256:c37eb031ed5732df72bf03e35176848d8a9db94d1dd329c2e7dfac08aaa4d72e
     labels:
       folder.view3: Security
       net.unraid.docker.icon: file://${SECRET_APPDATA}/icons/lldap.png
