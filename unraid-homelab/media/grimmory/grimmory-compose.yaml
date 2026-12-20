@@ -4,7 +4,7 @@ services:
     depends_on:
       books-db:
         condition: service_healthy
-    image: ghcr.io/grimmory-tools/grimmory:v3.6.0@sha256:d410bb532922f0487af68e3d8f120906411d746d4b6b8e0b7e7811783f286f77
+    image: ghcr.io/grimmory-tools/grimmory:v3.7.0@sha256:aab055e8fe7ab34d5821b7ab3ad7b2b118f9aa8dfdd7e74764f9ea3aa35cc241
     labels:
       folder.view3: Media
       net.unraid.docker.icon: file://${SECRET_APPDATA}/icons/grimmory.png
