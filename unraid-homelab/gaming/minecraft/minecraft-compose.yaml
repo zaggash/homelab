@@ -1,7 +1,7 @@
 services:
   minecraft-server:
     container_name: minecraft-server
-    image: itzg/minecraft-server:java21@sha256:265739e85f443b765a174dfc6409d050500dbc8850d79e58e8b38efc348529ee
+    image: itzg/minecraft-server:java21@sha256:a1e8612dba9cbda20e1a066a6c2f9001d9acc00f6abbae0131736a93d84c435a
     labels:
       folder.view3: Gaming
       net.unraid.docker.icon: file://${SECRET_APPDATA}/icons/minecraft.png
