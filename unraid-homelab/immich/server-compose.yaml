@@ -24,6 +24,7 @@ services:
       - immich-db
     volumes:
       - ${SECRET_IMMICH_UPLOAD_LOCATION}:/data
+      - ${SECRET_APPDATA}/immich/cache:/cache
       - /etc/localtime:/etc/localtime:ro
     environment:
       TZ: ${TZ}
