@@ -1,7 +1,7 @@
 services:
   sonarr:
     container_name: sonarr
-    image: ghcr.io/home-operations/sonarr:5.0.0@sha256:fe7ae20ae8230a13bf1cc6998cc322fbbc7c58b1fb898bf73e8beda7c98f8843
+    image: ghcr.io/home-operations/sonarr:5.0.0@sha256:9a52797ff6fab7948b1b36bb11873d118b48484100d7f8e512f71db742965fcf
     labels:
       folder.view3: Media
       net.unraid.docker.icon: file://${SECRET_APPDATA}/icons/sonarr.png
