@@ -1,7 +1,7 @@
 services:
   clonarr:
     container_name: clonarr
-    image: ghcr.io/prophetse7en/clonarr:v3.8.0@sha256:2507dd410a32a646af82ddcabc9212eee5438b3c3c19acf2808d1f00cef55b07
+    image: ghcr.io/prophetse7en/clonarr:v3.9.2@sha256:0fcc3efa65a214aeba6b89f2014423ff7cd6c82c477eca1d913f384531deef10
     labels:
       folder.view3: Media
       net.unraid.docker.icon: file://${SECRET_APPDATA}/icons/clonarr.png
